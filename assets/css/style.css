@@ -1,0 +1,147 @@
+/*  Header and Navigation */
+
+.site-header {
+    background-color: #111111;
+}
+
+.navbar {
+    min-height: 90px;
+    padding: 15px 0;
+}
+
+/* Brand Logo */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.logo-name {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    line-height: 1.2;
+}
+
+.logo-subtitle {
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+/* Navigation Links */
+
+.navbar-nav {
+    gap: 24px;
+}
+
+.navbar .nav-link {
+    color: #dddddd;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+/* Contact Button */
+
+.navbar .contact-button {
+    border: 1px solid #ffffff;
+    padding: 12px 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    text-align: center;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.navbar .contact-button:hover {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        gap: 16px;
+        padding: 24px 0;
+    }
+}
+
+/* Hero Section */
+
+.hero-section {
+    min-height: calc(100svh - 90px);
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../images/hero-wedding.jpg");
+
+    background-color: #222222;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #ffffff;
+    padding: 60px 20px;
+}
+
+/* Hero Category */
+
+.hero-category {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+
+/* Hero Heading */
+
+.hero-title {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 90px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+/* Hero Description */
+
+.hero-description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+/* Hero Button */
+
+.hero-button {
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 0;
+    padding: 14px 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #ffffff;
+    color: #111111;
+}
